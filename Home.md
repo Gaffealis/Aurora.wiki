@@ -2,6 +2,7 @@
 This page details the process for getting a dev machine setup to run Aurora.
 
 ## Windows
+Coming soon
 
 ## Mac
 Coming soon
